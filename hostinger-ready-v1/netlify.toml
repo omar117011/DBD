@@ -1,0 +1,18 @@
+[build]
+  publish = "dist"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/assessment/submit"
+  to = "/.netlify/functions/assessment-submit"
+  status = 200
+
+[[redirects]]
+  from = "/api/report/register"
+  to = "/.netlify/functions/report-register"
+  status = 200
+
+[[redirects]]
+  from = "/api/webhooks/whatsapp-status"
+  to = "/.netlify/functions/whatsapp-status"
+  status = 200
